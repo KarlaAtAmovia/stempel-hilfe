@@ -9,21 +9,19 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>Stempel-Hilfe Webfleet</title>
 <meta name="claude:search" content="Prototyp einer Schritt-für-Schritt-Hilfe zum Stempeln der Arbeitszeit am Webfleet-Gerät im Fahrzeug. Man wählt zuerst die Sprache, dann Anmelden, Beginnen, Pause, Beenden oder Status prüfen, und geht mit großen Weiter-Knöpfen im eigenen Tempo durch animierte Gerätebilder. Wie eine interaktive Kurzanleitung oder ein Klick-Tutorial für Tablet und Handy.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday, calm and very clear: older drivers, little German, one hand free
    IDEA the printed Müller Mobility Kurzanleitung turned into one step per screen, beside the real Webfleet device
    PICTURE the drawn Webfleet terminal, large, animating the one action of the current step
    COLOUR white ground, Müller navy, step colours from the Anleitung: green begin, amber pause, red end
-   TYPE Atkinson Hyperlegible throughout, large
+   TYPE the device's own system font (no external font), large
    LAYOUT laptop: device left, text and buttons right; tablet/phone: device on top, text and big buttons below */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1626);--ink:light-dark(#14213d,#eef2f8);--mute:light-dark(#55607a,#a9b3c7);--line:light-dark(#dfe4ee,#2a3550);--panel:light-dark(#f3f6fb,#18223a);--navy:#1d3363;--navy2:light-dark(#1d3363,#8fb0ff);--go:#2f7a4f;--pa:#b5701f;--st:#a83232;--focus:#f2b705}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.45 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;overflow-x:clip}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
 .app{min-height:100%;display:flex;flex-direction:column}
